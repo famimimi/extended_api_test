@@ -1,0 +1,105 @@
+"""Constants for Extended DEX API."""
+
+# API Endpoints
+MAINNET_REST_URL = "https://api.starknet.extended.exchange/api/v1"
+TESTNET_REST_URL = "https://api.starknet.sepolia.extended.exchange/api/v1"
+MAINNET_WS_URL = "wss://api.starknet.extended.exchange/stream.extended.exchange/v1"
+TESTNET_WS_URL = "wss://starknet.sepolia.extended.exchange/stream.extended.exchange/v1"
+
+# Rate Limits
+DEFAULT_RATE_LIMIT = 1000  # requests per minute
+MARKET_MAKER_RATE_LIMIT = 60000  # requests per 5 minutes
+
+# Order Types
+ORDER_TYPE_LIMIT = "LIMIT"
+ORDER_TYPE_MARKET = "MARKET"
+ORDER_TYPE_CONDITIONAL = "CONDITIONAL"
+ORDER_TYPE_TPSL = "TPSL"
+
+# Order Sides
+SIDE_BUY = "BUY"
+SIDE_SELL = "SELL"
+
+# Order Status
+STATUS_NEW = "NEW"
+STATUS_PARTIALLY_FILLED = "PARTIALLY_FILLED"
+STATUS_FILLED = "FILLED"
+STATUS_UNTRIGGERED = "UNTRIGGERED"
+STATUS_CANCELLED = "CANCELLED"
+STATUS_REJECTED = "REJECTED"
+STATUS_EXPIRED = "EXPIRED"
+STATUS_TRIGGERED = "TRIGGERED"
+
+# Time in Force
+TIF_GTT = "GTT"  # Good Till Time
+TIF_IOC = "IOC"  # Immediate or Cancel
+
+# Position Sides
+POSITION_LONG = "LONG"
+POSITION_SHORT = "SHORT"
+
+# Trigger Price Types
+TRIGGER_LAST = "LAST"
+TRIGGER_MARK = "MARK"
+TRIGGER_INDEX = "INDEX"
+
+# Trigger Directions
+TRIGGER_UP = "UP"
+TRIGGER_DOWN = "DOWN"
+
+# Self Trade Protection Levels
+STP_DISABLED = "DISABLED"
+STP_ACCOUNT = "ACCOUNT"
+STP_CLIENT = "CLIENT"
+
+# Trade Types
+TRADE_TYPE_TRADE = "TRADE"
+TRADE_TYPE_LIQUIDATION = "LIQUIDATION"
+TRADE_TYPE_DELEVERAGE = "DELEVERAGE"
+
+# Asset Operation Types
+OPERATION_DEPOSIT = "DEPOSIT"
+OPERATION_WITHDRAWAL = "WITHDRAWAL"
+OPERATION_TRANSFER = "TRANSFER"
+OPERATION_CLAIM = "CLAIM"
+
+# Asset Operation Status
+OPERATION_CREATED = "CREATED"
+OPERATION_IN_PROGRESS = "IN_PROGRESS"
+OPERATION_COMPLETED = "COMPLETED"
+OPERATION_REJECTED = "REJECTED"
+
+# Market Status
+MARKET_ACTIVE = "ACTIVE"
+MARKET_REDUCE_ONLY = "REDUCE_ONLY"
+MARKET_DELISTED = "DELISTED"
+MARKET_DISABLED = "DISABLED"
+
+# Candle Intervals
+INTERVAL_1M = "1m"
+INTERVAL_5M = "5m"
+INTERVAL_15M = "15m"
+INTERVAL_30M = "30m"
+INTERVAL_1H = "1h"
+INTERVAL_4H = "4h"
+INTERVAL_1D = "1d"
+
+# Candle Types
+CANDLE_TRADES = "trades"
+CANDLE_MARK_PRICES = "mark-prices"
+CANDLE_INDEX_PRICES = "index-prices"
+
+# WebSocket Channels
+WS_CHANNEL_ORDERBOOK = "orderbook"
+WS_CHANNEL_TRADES = "trades"
+WS_CHANNEL_FUNDING = "funding"
+WS_CHANNEL_CANDLES = "candles"
+WS_CHANNEL_MARK_PRICE = "markPrice"
+WS_CHANNEL_INDEX_PRICE = "indexPrice"
+WS_CHANNEL_ACCOUNT = "account"
+
+# Default Values
+DEFAULT_TIMEOUT = 30.0
+DEFAULT_USER_AGENT = "extended-python-client/1.0.0"
+MAX_EXPIRY_DAYS_MAINNET = 90
+MAX_EXPIRY_DAYS_TESTNET = 28
